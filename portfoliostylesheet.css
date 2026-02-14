@@ -1,0 +1,265 @@
+/* This is the heading styling */
+
+h1 {
+  position: relative;
+  margin-top: 10%;
+  font-size: 40px;
+  text-align: center;
+  margin-left: auto;
+  font-family: "Montserrat", sans-serif;
+}
+
+h2 {
+  margin-top: 40px;
+  font-size: 40px;
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+}
+
+h3 {
+  margin-top: 100px;
+  margin-left: 20px;
+  margin-bottom: 10px;
+  font-size: 30px;
+  font-family: "Montserrat", sans-serif;r;
+}
+
+/* This is the navigation styling */
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px 0px;
+  z-index: 1000;
+  background-color: rgba(50, 50, 60, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.52);
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+nav li {
+  margin-right: 5px;
+  display: inline-block;
+}
+
+nav a {
+  font-family: "Montserrat", sans-serif;
+  color: #fff;
+  font-size: 16px;
+  text-decoration: none;
+  transition: color 0.3s, border-bottom 0.3s;
+  padding-bottom: 5px;
+  position: relative;
+  display: inline-block;
+}
+
+nav a:hover {
+  color: #1b1b20;
+  border-bottom: 2px solid white;
+}
+
+body {
+  background-color: black;
+  font-family: "Montserrat", sans-serif;
+  color: #fff;
+}
+
+/* This is the column styling */
+
+.two-column-container {
+  justify-content: space-between;
+}
+
+.column h2 {
+  font-size: 70px;
+  float: left;
+  width: 300px;
+  height: 200px;
+  margin-right: 10%;
+  margin-left: 20%;
+  font-family: "Montserrat", sans-serif;
+}
+
+.column p {
+  width: 300px;
+  height: 200px;
+  display: flex;
+  margin-right: 0px;
+  margin-left: 0px;
+  margin-top: 50px;
+  display: inline-block;
+  font-family: "Montserrat", sans-serif;
+}
+
+column {
+  flex-basis: 48%;
+  justify-content: space-between;
+}
+
+/* This is the button styling */
+
+.column button {
+  background-color: white;
+  text-decoration: none;
+  font-size: 14px;
+  color: black;
+  font-family: "Times New Roman", Times, serif;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.column button:hover {
+  color: rgb(134, 131, 131);
+  text-decoration: underline;
+}
+
+
+/* This is the main content styling */
+
+.main-content p {
+  width: 100%;
+  margin-right: 10px;
+  margin-left: 10px;
+  margin-top: 10px;
+  display: inline-block;
+  font-size: 30px;
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  
+}
+
+.contact-information {
+  background-color: rgba(50, 50, 60, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.52);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.form-message {
+  background-color: rgba(50, 50, 60, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.52);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.form-fillout {
+  background-color: rgba(50, 50, 60, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.52);
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 8px;
+  font-family: "Montserrat", sans-serif;
+}
+
+label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.column button {
+  background-color: black;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* This is the gallery styling */
+
+#main-gallery-container {
+  margin-top: 50px;
+}
+
+#gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 75vw;
+  margin-left: 150px;
+}
+
+figure {
+  margin: 10px;
+  padding: 0px;
+  position: relative;
+}
+
+figure img {
+  width: 25%;
+}
+
+#gallery img {
+  padding: 0px;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  box-shadow: 0px 0px 3px;
+  z-index: -1;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+#gallery button {
+  background-color: black;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-left: 10px;
+}
+
+#gallery button:hover {
+color: rgb(134, 131, 131);
+  text-decoration: underline;
+}
+
+/* This is the images styling */
+
+.image {
+  display: flex;
+  max-width: 100%;
+  margin-right: 50px;
+  margin-left: 20px;
+  margin-top: 20px;
+  justify-content: center;
+  z-index: -1;
+}
+.image2 {
+  display: flex;
+  max-width: 100%;
+  padding: 20px;
+  justify-content: center;
+}
+
